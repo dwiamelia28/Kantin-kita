@@ -11,3 +11,6 @@
 ## Fitur Di Luar Lingkup
 1. Pengantaran makanan ke alamat mahasiswa.
 2. Pembayaran menggunakan cicilan atau layanan pinjaman.
+## Alasan Pengecualian
+
+Fitur pengantaran makanan tidak dimasukkan karena fokus rilis pertama adalah pemesanan dan pengambilan makanan langsung di kantin. Pembatasan ini membantu pengembangan awal tetap sederhana dan sesuai kebutuhan utama.
